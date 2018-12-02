@@ -4,6 +4,7 @@ Welcome to the BBM-Bridge-Baby-Monitor wiki!
 
 # Table of contents
 * [Bridges](#bridges)
+* [Accident in Bridges](#accident-in-bridges)
 * [Arduino](#arduino)
 * [Raspberry Pi](#raspberry-pi)
 * [Bluemix](#bluemix)
@@ -70,4 +71,6 @@ PetaLinux Ultra96 Document: http://zedboard.org/sites/default/files/documentatio
 Ultra96 Product Page: https://www.96boards.org/product/ultra96/
 
 Fast Fourier Transform: https://www.dspguide.com/ch12/2.htm
+
+Accident Bridge List: https://en.wikipedia.org/wiki/List_of_bridge_failures
 
