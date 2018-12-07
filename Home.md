@@ -50,7 +50,7 @@ FFTs were first discussed by Cooley and Tukey (1965), although Gauss had actuall
 
 ![FFT](https://img.europapress.es/fotoweb/fotonoticia_20180321105109_640.jpg)
 
-## References:
+## References and Documents:
 
 Info for the Arduino boards: https://www.arduino.cc/en/Main/Boards
 
@@ -73,4 +73,15 @@ Ultra96 Product Page: https://www.96boards.org/product/ultra96/
 Fast Fourier Transform: https://www.dspguide.com/ch12/2.htm
 
 Accident Bridge List: https://en.wikipedia.org/wiki/List_of_bridge_failures
+
+Curtin Living Labs: http://livinglabs.curtin.edu.au/#/
+
+Etcher to Flash SD Cards: https://www.balena.io/etcher/
+
+Arduino Create WEB Platform: https://create.arduino.cc/
+
+FileZilla: https://filezilla-project.org/download.php?type=client
+
+Pushetta Documents: http://www.pushetta.com/
+
 
